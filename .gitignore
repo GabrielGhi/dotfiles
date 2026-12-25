@@ -2,6 +2,5 @@
 !/.gitignore
 !/hypr
 !/waybar
-!/wayle
 hypr/.vscode
 hypr/config/*.noctalia
