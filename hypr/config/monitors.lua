@@ -7,8 +7,25 @@
 --     scale     = "1",
 -- })
 
-hl.monitor({ output = MONITOR1, mode = "preferred", position = "auto", scale = "1" })
+-- Principal: ASUS QHD
+hl.monitor({
+    output   = "DP-1",
+    mode     = "2560x1440@200",
+    position = "0x0",
+    scale    = 1,
+    vrr = 2,
+})
 
-if MONITOR2 then
-    hl.monitor({ output = MONITOR2, mode = "preferred", position = "auto", scale = "1" })
-end
+-- Secundário: Dell em pé, à direita
+hl.monitor({
+    output    = "DP-2",
+    mode      = "1920x1080@60",
+    position  = "2560x-400",
+    scale     = 1,
+    transform = 3,
+})
+
+hl.workspace_rule({ workspace = "1", monitor = "DP-1", default = true })
+hl.workspace_rule({ workspace = "10", monitor = "DP-2", default = true })
+
+hl.config({ cursor = { default_monitor = "DP-1" } })
