@@ -8,8 +8,7 @@ CALCULATOR   = "gnome-calculator"
 
 -- Monitors
 MONITOR1 = "DP-1"
-MONITOR2 = nil
-MONITOR3 = nil
+MONITOR2 = "DP-2"
 PRIMARY_MONITOR = MONITOR1
 
 -- Workspaces
